@@ -56,7 +56,14 @@ Topic: **art apps**
     * The [reference](https://kreska.art/) and [canvas](https://canvia.art/pages/digital-art-canvas**) are mildly complex because for the canvas you need to set it up such as saving the drawing or project you made and also has to change different settings to better fit your style that you want to draw in. The website ***KRESKA*** art is slightly complex because it teaches you how to draw and there are lessons you have to follow instead of plainly draw on a sketch pad. The lessons for the ***KRESKA*** gets harder and harder over time which can be hard for people who are able to catch up, the **CANVAS*** is sometimes confusing to work with as there are a lot of options unlike the ***digital pen*** in which is only to help you draw easier.
       ## most complex
       * the most complex is the website [spread art](https://krita.org/en/ ) and also [animation](https://www.fudgeanimation.com/journal/the-evolution-of-animation-a-timeline) and the reason why I say this is complex because animation is hard as it demands multiple drawing of the same quality and not only that you have to draw multiple of the same image over and over and if you mess up one piece it can ruin the animation. The other reason why I put ***KRITA*** in the complex section is because in order for people to buy your art you need to be good at it, the truth is people won't spend money on art that they think looks bad. This is why people who sell art and animate are amazing artists as they are able to produce quality work many times over. Both of these demand quality work and also efficiency.
-     
+
+    ## Inventions
+
+    ## Brain scanner
+-    What it can do is that some people can image a great art work but the only problem is that they aren't skill enough to be able to draw this art work, this is where the brain scanner comes in and what it does is that it scans the brain for images that you imagine and it is able to put onto a digital canvas that you can show to other people.
+-    This is helpful as it also allows people with disabilities to draw since some people might have lost their arms. This allows people who are very imaginative or people who can draw regularly to draw and compete with people who are skilled at drawing with pens and brushes. This chip is very easy to access as it is a small chip that can be inserted to the brain from the eyelids by a trained medical professional.
+-    This device is able to compete with things such as Ai as it is still made by humans it is just that it was painted not by telling the robot ideas and let them figure it out instead it is a image that is directly from your brain where you can draw from your childhood or also make a animation about a certain part of your childhood
+-    This can be amazing for both the art world and also the animation 
 
 ## Part B: possible future technology
 * Idea
