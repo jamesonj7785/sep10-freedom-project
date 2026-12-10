@@ -8,12 +8,12 @@ Topic: **art apps**
 ## Part A: existing technology
 
 ##### Software
-*The first app I found was sketchpad
+*The first app I found was artworkout
 * basic teaching of how to draw
-* Lots of things given to u such as different brushes and more
-* Gives you assisted tools to better draw
-* Allows people with color blindness to draw as well
- * https://sketch.io/sketchpad/
+* This app teaches people how to improve their drawing and also teaches them how to create basic levels of art such as making 3d shapes and depths.
+* **artworkout** teaches people how to do depths and also is an app to let people draw freely like a sketch pad while also giving tips on where to get better at.
+* This app allows you to draw with random people and also contains lessons that you can follow to improve your art skills.
+ * [improve your art](https://artworkout.app/)
 
 *The second app I found was KRESKA
 * Allows you to have a reference on the side
