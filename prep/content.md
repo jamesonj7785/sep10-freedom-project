@@ -8,27 +8,26 @@ Topic: **art apps**
 ## Part A: existing technology
 
 ##### Software
-*The first app I found was artworkout
+# **Basics to the art world**
 * basic teaching of how to draw
 * This app teaches people how to improve their drawing and also teaches them how to create basic levels of art such as making 3d shapes and depths.
 * **artworkout** teaches people how to do depths and also is an app to let people draw freely like a sketch pad while also giving tips on where to get better at.
 * This app allows you to draw with random people and also contains lessons that you can follow to improve your art skills.
  * [improve your art](https://artworkout.app/)
 
-*The second app I found was KRESKA
-* Allows you to have a reference on the side
-* Allows for different fonts and different background style
-* Helps with animations
-* gives drawing lessons
-* Hints on how to improve a drawing
-* https://kreska.art/
+# **How to advance further**
+* **KRESKA** is a more professional drawing app as it has much more tools that might confuse beginners which is why it isn't beginner friendly
+* This app is amazing for people who knows what to do with it as it contains over 180+ brushes and that's just the surface of the app
+* The app can help you learn the basics of animation which can help you further advance your skills at art which starts to teach you autonomy and also perspective.
+* After learning and getting into lighting and also learning how to blend two images together you are able to advance into apps that helps you find a job or show your artistic skills to a wider audience
+* [kreska](https://kreska.art/)
 
-* The third app I found was Krita
-* This app was made for people who wants to show their art to a wider audience
-* Helps artist make money off art
-* Allows for artist to show their art to a wider audeince
-* It is also able to help them animate for different companies
-* https://krita.org/en/ 
+# **How to sell your art**
+* The app that I am talking about here is an app that is able to spread your art onto a wider platform, this app is a place where you can sell your art to others and also make a name for yourself
+* **artplacer** contains thousands of different art from people who wants to sell them, you can see what kind of art that people want using this app and earn some money from it
+* **AVG** is a website that helps you find a job in actually drawing for a game, VFX, animation,Film making, and even for rookies who are new to getting a job that requires art
+* **AVG** provides many benefits as it shows you where and what a certain job requires so you know what the job is asking of you before you sign up.
+* [artplacer](https://www.artplacer.com/)[AVG](https://www.avgguild.org/post/beyond-fiverr-10-freelance-platforms-for-animators-vfx-artists-and-game-developers)
 
 ##### Hardware
 * ## digital pen
