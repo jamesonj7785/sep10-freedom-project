@@ -36,11 +36,15 @@ Topic: **art apps**
 * Digital pens allowed people who's jobs it draw or animate for different projects that they work on, this was able to help speed up the producion of animation instead of flipping papers together to see if the next frames work. It is also easier to send  digital drawings through email as it was able to be copied and also tweaked on at any time of the day from anywhere that you have access to the digital pen and an ipad.
   [digital pen](https://medium.com/past-present-and-future-of-the-digital-pen/digital-pen-227bdba03903)
 
+  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUXJ5f8njfbBSTO0eCe4LOtQ0CO-HhEtNk4sfPijul9Q&s=10)
+
   ## digital canvas
   * A  ***digital canvas*** is less accessible unlike the digital pencil, its purpose to help people who who wants to draw and assist them by making it easier to have outlines, color, and also to animate. The digital canvas was actually created in 1974-1977 which was first a mathematically made art on a sketch pad, the time difference between each two different devices shows that even if the pen wasn't created until recent years people still drew digitally years ago the difference is that it is easier now than it was before.
   * The time when digital art started to gain more attention is when the digital pen was created and the wider audience saw the benefits of digital art instead conventional means of drawing such as paper and pencil. The digital canvas allowed you to color things without failing as if you screwed up in coloring it is hard to fix, unlike a real pen and paper if you screw up or didn't like something when u draw digitally you are able to fix it almost instantly.
   * The creator of the first sketch pad on computer was john witney and it was made through mathematical equations but now days it is possible for art to be completely made from artificial intelligence,  as art evolved over time the method to make it also changes. People prefer convenience the most when it comes to art and digitized things are able to provide it to them.
   * [digital canvas](https://canvia.art/pages/digital-art-canvas**)
+ 
+  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRREvlok-NxRMTNW1G1xAZujGZqxcs2rkSZG1OwW2j8iA&s)
  
     ## animation
   *  The ***history of animation*** spans for hundreds of years and it started all the way back in 1895, it was revolutionary as it was able to run drawing in art and somehow make those image look like it is moving. Animation today is a very big industry as there are people who are hired to animate for people and there are different types of animation not just 2d drawings. The earliest form of animation was putting two different images together than flipping between them to make it look like they were moving and people would draw a lot of images and let them flip through to get the animation they need.
@@ -63,5 +67,26 @@ Topic: **art apps**
 * ## Brain scanner
 -    What it can do is that some people can image a great art work but the only problem is that they aren't skill enough to be able to draw this art work, this is where the brain scanner comes in and what it does is that it scans the brain for images that you imagine and it is able to put onto a digital canvas that you can show to other people.
 -    This is helpful as it also allows people with disabilities to draw since some people might have lost their arms. This allows people who are very imaginative or people who can draw regularly to draw and compete with people who are skilled at drawing with pens and brushes. This chip is very easy to access as it is a small chip that can be inserted to the brain from the eyelids by a trained medical professional.
--    This device is able to compete with things such as Ai as it is still made by humans it is just that it was painted not by telling the robot ideas and let them figure it out instead it is a image that is directly from your brain where you can draw from your childhood or also make a animation about a certain part of your childhood
+-    This device uses ai to scan your brain and than it helps you draw out what the image you want it to look like, it can help you find your art style and also help people whos job is to animate. Using this device for animation is very helpful as it allows your to quickly draw out many differnet frames instead of spending all of your time on one frame, this device can revolutionize the production of animation and be a great use to people who needs animation done for their jobs.
 -    This can be amazing for both the art world and also the animation as you can just image the moves that each drawing
+  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqVqoaXrwkbhc6t2G3_NNQbQ8sPm55nuuUaYsrCcgRBA&s=10)
+* ## emotion scanner
+- there are many ways to express yourself  in art and sometimes people have a hard time doing that in art form, art is a very easy way to express someone's thought process or how they feel and the problem that people have is being able to correctly draw that idea out, this is where my device comes in and it solves that problem by helping the user correctly paint it out. the patterns, shapes, colors, and intensity all onto a empty canvas that is ready to be shown or kept to yourself about how a brain works, this can also help doctors as they can use this to treat people with brain problems to see communicate wit them.
+- The device works by connecting a head set to a persons head, it sends waves that bounces around the brain's signals that gets printed out onto a canvas or can be shown to other people. This device can help people who struggle with difficult feelings to correctly share it out with someone else.
+
+ ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl6GWWzGvaUNAc6Hy8yim4EnPUyaBXGpcIYpS5T-06Jg&s=10)
+  * ## Trash extracter
+- This device can help produce many art to express how the world is doing at the moment, there are many forms of art and turning trash into treasure is one to them. This puts the phrase **one mans trash is another mans treasure** into real life art.
+- what this device will do is it will either extract the material's cells and atoms and than either fusing it or using the material it has to make something new, this can also not only be used for art but also used to clean the environment as it can make a trash that somebody has used to be used again by another person so it isnt wasteful
+- This device is going to mix the trash that it has been filled with and using the blueprint that the artist has given to it to make the art, this way both sides needs to provide something of value for the machine to know what to make for the art.
+- this machine can provide useful products for the people and also make it more accesible for those people to get it, this way companies can spend less money on packaging and instead be able to reuse the trash that people have left behind.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvuboYu1J-821VqQuGkLUC8f1tn9UrDG5-xMOYhtWdRw&s=10)
+
+* ## Indoor life machine
+- nature is often considered a greatest form of art as things in natrual is beautiful but what if you can do and see a small portion of nature without having to leave your house? this is what the **indoor life machine** does as it can show you a hologram or actually grow different plants in a small box
+- this box can help grow plants or just to show you a 3d hologram of what you can experience if you actually left the house
+- People can get a better look at the drawing instead of having to use 2d images to draw, this device can provide artist with a great insight on what they can do to improve their drawing and what they can do to further better their understanding of art.
+- This box can also be used to grow flowers as it has a Artificial light and also the machine waters the plant life that is growing in it
+- This box will further advance the art field as it allows people to get better insight of what things look like for their art project or just for drawing to relax
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmzJhYOltMHBrlJ-1Hk7_LdWifHStE_9rd8O5NOfDQtw&s=10)
