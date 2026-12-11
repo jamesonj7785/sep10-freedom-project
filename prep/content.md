@@ -89,4 +89,5 @@ Topic: **art apps**
 - People can get a better look at the drawing instead of having to use 2d images to draw, this device can provide artist with a great insight on what they can do to improve their drawing and what they can do to further better their understanding of art.
 - This box can also be used to grow flowers as it has a Artificial light and also the machine waters the plant life that is growing in it
 - This box will further advance the art field as it allows people to get better insight of what things look like for their art project or just for drawing to relax
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmzJhYOltMHBrlJ-1Hk7_LdWifHStE_9rd8O5NOfDQtw&s=10)
